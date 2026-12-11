@@ -2,10 +2,10 @@
 
 ## Description
 
-**version 2.0**
+**version 3.0**
 
 This program gives the user information on different types of colorblindness and some basic color combinations to use/avoid
-depending on what the user inputs. It also will soon be able to give the user a number to compliment the one they input.
+depending on what the user inputs. It also allegedly gives the user a number to compliment the one they input.
 
 ## Developer
 
@@ -31,4 +31,7 @@ I
 Avoid using red and green shades next to each other, blue and purple do not work well together but paired with other colors will stand out.
 Place blue/purple near green/red for maximum visibility.
 It is optimal to avoid all colors that are difficult to see, unless you are using a grayscale pallet.
+Would you like a suggested color to use? Y/N
+Color suggested: 205 000 105
+
 ```
